@@ -1,21 +1,20 @@
 # US Customer Success Jobs
 
-Open customer success roles at US employers: 123 customer success roles at 91 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=customer-success).** Last updated 2026-12-05.
+Open customer success roles at US employers: 123 customer success roles at 92 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=customer-success).** Last updated 2026-12-06.
 
 All 123 are listed below. Browse the newest on [warmada.com/jobs/customer-success](https://warmada.com/jobs/customer-success?utm_source=github&utm_medium=list&utm_campaign=customer-success).
 
-**By city:** New York (16) · San Francisco (12) · Seattle (2) · Boston (5) · Austin (3) · Chicago (6) · Los Angeles (2) · Denver (4) · Dallas (3) · Miami (1) · Remote (28) · Elsewhere in the US (41)
+**By city:** New York (15) · San Francisco (12) · Seattle (2) · Boston (5) · Austin (3) · Chicago (6) · Los Angeles (2) · Denver (4) · Dallas (3) · Miami (1) · Remote (28) · Elsewhere in the US (42)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a customer success role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (16)
+## New York (15)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Navan](https://warmada.com/companies/navan?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Manager, Enterprise Customer Success | Austin, TX; New York, NY; Palo Alto, CA or San Francisco, CA | Dec 3 | [Apply](https://navan.com/careers/openings?gh_jid=8241854) · [Find the hiring manager](https://warmada.com/job/navan-manager-enterprise-customer-success-94c07410-050a-4b9b-a0e8-288a070774c7?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
-| Topline Pro | Customer Onboarding Specialist | Brooklyn, New York | Dec 2 | [Apply](https://jobs.ashbyhq.com/topline-pro/809f322f-9be8-4afc-be86-ff8c110fd1af) · [Find the hiring manager](https://warmada.com/job/topline-pro-customer-onboarding-specialist-13523ae2-ed6a-481d-b50c-57dbb88e53f1?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | Pinecone | Director, Customer Success | New York City | Dec 2 | [Apply](https://jobs.ashbyhq.com/pinecone/b950fe44-57ee-4bde-8f3f-2c0c4c5a3732) · [Find the hiring manager](https://warmada.com/job/pinecone-director-customer-success-03f7fb9e-23d0-4532-8b14-34c307baa23d?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | [Nourish](https://warmada.com/companies/nourish?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Customer Experience Lead | New York, NY or Remote | Dec 2 | [Apply](https://job-boards.greenhouse.io/usenourish/jobs/5498868008) · [Find the hiring manager](https://warmada.com/job/nourish-customer-experience-lead-54992f81-2a70-4cec-a404-5eb07a5a5e1d?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | Greenboard | Customer Success Associate | New York City | Dec 2 | [Apply](https://jobs.ashbyhq.com/Greenboard/14f81974-9d2d-453b-b985-271e61f02c9d) · [Find the hiring manager](https://warmada.com/job/greenboard-customer-success-associate-56a87c20-cf52-4775-a788-b299f0be6a16?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
@@ -147,11 +146,12 @@ A bad listing? Email hello@warmada.com with the link.
 | [Zscaler](https://warmada.com/companies/zscaler?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Senior Professional Services Consultant - Zero Trust Branch Specialist | Remote - USA | Nov 23 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5297257007) · [Find the hiring manager](https://warmada.com/job/zscaler-senior-professional-services-consultant-zero-trust-branch-specialist-11a10834-cf1f-4db0-9398-2ff003fdd0eb?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | Ambience Healthcare | Clinician Support Specialist (Contract) | Remote - US | Nov 23 | [Apply](https://jobs.ashbyhq.com/ambiencehealthcare/386868fe-82f9-4861-93ec-4ef0467455a6) · [Find the hiring manager](https://warmada.com/job/ambience-healthcare-clinician-support-specialist-contract-b657ed9d-ad0d-4c80-a6d7-c74d3624dc46?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 
-## Elsewhere in the US (41)
+## Elsewhere in the US (42)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Coalition, Inc.](https://warmada.com/companies/coalition-inc?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Customer Success Associate | Provo, UT (On-site) | Dec 4 | [Apply](https://www.coalitioninc.com/job-posting?gh_jid=4761114005) · [Find the hiring manager](https://warmada.com/job/coalition-inc-customer-success-associate-a3414a42-f4b9-4a47-bdbf-98d4d001f8e9?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
+| Suki | Customer Success Manager I (Trainer) | Redwood City, CA | Dec 4 | [Apply](https://www.suki.ai/open-positions?gh_jid=8225555003) · [Find the hiring manager](https://warmada.com/job/suki-customer-success-manager-i-trainer-6adbd31e-44e6-418e-9646-2c800c4b1e36?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | [Avetta, LLC](https://warmada.com/companies/avetta-llc?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Supplier Success Professional (B2B Customer Support) | Lehi, Utah, United States | Dec 4 | [Apply](https://www.avetta.com/careers/job?gh_jid=8225795003) · [Find the hiring manager](https://warmada.com/job/avetta-llc-supplier-success-professional-b2b-customer-support-b66c67a4-f7c9-4832-b16b-0e20c7e0eaf0?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | [OnBoard](https://warmada.com/companies/onboard?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Customer Support Specialist I | Indianapolis, Indiana, United States; United States | Dec 4 | [Apply](https://job-boards.greenhouse.io/onboardmeetings/jobs/6280807004) · [Find the hiring manager](https://warmada.com/job/onboard-customer-support-specialist-i-d468cba4-f343-4bdb-8bb2-84b5531cfb0e?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | [Verkada](https://warmada.com/companies/verkada?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Customer Success Manager – Federal Executive Protection and Residential Security | Washington, D.C. United States | Dec 4 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5317243007) · [Find the hiring manager](https://warmada.com/job/verkada-customer-success-manager-federal-executive-protection-and-residential-se-a8e35c2e-1b35-4530-95e4-ebf3a2f815a6?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
