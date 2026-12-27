@@ -1,16 +1,16 @@
 # US Customer Success Jobs
 
-Open customer success roles at US employers: 207 customer success roles at 157 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=customer-success).** Last updated 2026-12-26.
+Open customer success roles at US employers: 206 customer success roles at 156 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=customer-success).** Last updated 2026-12-27.
 
-All 207 are listed below. Browse the newest on [warmada.com/jobs/customer-success](https://warmada.com/jobs/customer-success?utm_source=github&utm_medium=list&utm_campaign=customer-success).
+All 206 are listed below. Browse the newest on [warmada.com/jobs/customer-success](https://warmada.com/jobs/customer-success?utm_source=github&utm_medium=list&utm_campaign=customer-success).
 
-**By city:** New York (32) · San Francisco (23) · Boston (4) · Austin (2) · Chicago (8) · Los Angeles (3) · Denver (7) · Washington, DC (1) · Atlanta (2) · Dallas (3) · Miami (1) · Philadelphia (1) · Remote (61) · Elsewhere in the US (59)
+**By city:** New York (33) · San Francisco (23) · Boston (4) · Austin (2) · Chicago (7) · Los Angeles (3) · Denver (7) · Washington, DC (1) · Atlanta (2) · Dallas (3) · Miami (1) · Philadelphia (1) · Remote (60) · Elsewhere in the US (59)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match customer success, so one can land on the wrong list. A posting that names several cities is listed under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (32)
+## New York (33)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Cato Networks](https://warmada.com/companies/cato-networks?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Customer Success Manager | New Jersey, United States; New York, New York, United States | Dec 21 | [Apply](https://www.catonetworks.com/careers/careers-post/5060332101?gh_jid=5060332101) · [Find the hiring manager](https://warmada.com/job/cato-networks-customer-success-manager-d005f446-2786-47b6-8c0d-690525f609ae?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | [CreatorIQ](https://warmada.com/companies/creatoriq?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Customer Success Partner - Enterprise (New York) | New York | Dec 21 | [Apply](https://jobs.ashbyhq.com/creatoriq/c8a6060e-cc1f-4831-bf9e-d32ed9d63c24) · [Find the hiring manager](https://warmada.com/job/creatoriq-customer-success-partner-enterprise-new-york-3f5dfa05-2ba0-4279-9f7a-d059563fe4f5?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | [CreatorIQ](https://warmada.com/companies/creatoriq?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Customer Success Partner - Agency (New York) | New York | Dec 21 | [Apply](https://jobs.ashbyhq.com/creatoriq/a25e09f7-f2ea-4089-b8a6-729c5f5e2cdc) · [Find the hiring manager](https://warmada.com/job/creatoriq-customer-success-partner-agency-new-york-b427cb2e-b021-4b7e-963a-21fee06ffe8f?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
+| [Peregrine Technologies](https://warmada.com/companies/peregrine-technologies?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Support Lead | New York, New York | Dec 21 | [Apply](https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4766341005) · [Find the hiring manager](https://warmada.com/job/peregrine-technologies-support-lead-6a6b82ad-7a31-4ac3-a475-cd13d577dbca?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | Agentio | Senior Director, Client Success (People Manager) | New York, NY | Dec 21 | [Apply](https://jobs.ashbyhq.com/agentio/b3561928-5819-4aa7-8685-0dace3e6f51e) · [Find the hiring manager](https://warmada.com/job/agentio-senior-director-customer-success-people-manager-3516134c-f7ce-4666-b856-476d2287dd78?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | Fora | IT Support Specialist | New York City | Dec 21 | [Apply](https://www.foratravel.com/careers/jobs?gh_jid=5513011008) · [Find the hiring manager](https://warmada.com/job/fora-it-support-specialist-277b1291-ae7d-4eac-a844-4494a4ea7746?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | Maximus Health, Inc. | Manager, Customer Support (Remote) | United States (Remote); Los Angeles, California, United States; New York, New York, United States | Dec 19 | [Apply](https://jobs.ashbyhq.com/maximustribe/ecca71e7-d9be-4de7-8fdb-ed3cef4e5d3b) · [Find the hiring manager](https://warmada.com/job/maximus-health-inc-manager-customer-support-remote-86f7a6b3-47a2-4dc9-acb9-2bf15bd8ad66?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
@@ -91,14 +92,13 @@ A bad listing? Email hello@warmada.com with the link.
 | [Formlabs](https://warmada.com/companies/formlabs?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Production Support Engineer - Austin, TX | Austin, Texas | Dec 21 | [Apply](https://careers.formlabs.com/job/8506843/apply/?gh_jid=8506843) · [Find the hiring manager](https://warmada.com/job/formlabs-production-support-engineer-austin-tx-504d668d-f40c-4deb-8ae9-6dcd1314d2a0?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | Envoy | Mid Market Customer Success Manager | Austin, TX | Dec 17 | [Apply](https://jobs.ashbyhq.com/Envoy/9cbc8a7d-4159-4a52-bd93-e7bb06f43a01) · [Find the hiring manager](https://warmada.com/job/envoy-mid-market-customer-success-manager-e3661995-b8b5-4429-8dc5-9aa1024be2e2?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 
-## Chicago (8)
+## Chicago (7)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Fin](https://warmada.com/companies/fin?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Senior Manager, Customer Success | Chicago, Illinois | Dec 22 | [Apply](https://job-boards.greenhouse.io/intercom/jobs/8510070) · [Find the hiring manager](https://warmada.com/job/fin-senior-manager-customer-success-6ccf5e6c-ef8f-47d1-b866-0a6b42605ee9?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | [OpenGov](https://warmada.com/companies/opengov?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Implementation Consultant | US \| Illinois \| Chicago | Dec 21 | [Apply](https://jobs.ashbyhq.com/opengov/af369ffc-2b66-4bb9-b772-b3e8cb2423b1) · [Find the hiring manager](https://warmada.com/job/opengov-implementation-consultant-5e96d4b2-dc29-4bf9-80d4-000f5bdcc0b3?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | Loadsmart | Customer Success Manager | Chicago | Dec 21 | [Apply](https://jobs.lever.co/loadsmart/d6742eae-96e4-40b8-85fa-bf5f0f76ff56) · [Find the hiring manager](https://warmada.com/job/loadsmart-customer-success-manager-0138187e-6d73-4b0a-905e-6008679401e8?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
-| [Clera](https://warmada.com/companies/clera?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Head of Customer Success | Chicago, Illinois, United States | Dec 19 | [Apply](https://jobs.ashbyhq.com/Clera/0bf2fb09-8963-42a3-b8e5-67d81f9b3639) · [Find the hiring manager](https://warmada.com/job/clera-head-of-customer-success-826235ae-b7f1-4b12-92d1-67fdd1e57a04?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | [Stripe](https://warmada.com/companies/stripe?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Customer Success Manager, Issuing | Chicago, IL; Atlanta, GA | Dec 18 | [Apply](https://stripe.com/jobs/search?gh_jid=8501550) · [Find the hiring manager](https://warmada.com/job/stripe-customer-success-manager-issuing-606bb6fe-5a17-4a2d-8a4f-68e994bac54d?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | [OpenGov](https://warmada.com/companies/opengov?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Customer Success Manager III - Chicago, IL | US \| Illinois \| Chicago | Dec 17 | [Apply](https://jobs.ashbyhq.com/opengov/7257e3fd-5ecc-4840-9c30-121fcbf52d9c) · [Find the hiring manager](https://warmada.com/job/opengov-customer-success-manager-iii-chicago-il-0bb47428-b576-4d16-9e42-2958aed42e66?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | Mintel | Client Success Manager, Latin America | Chicago | Dec 17 | [Apply](https://www.mintel.com/job/8496213?gh_jid=8496213) · [Find the hiring manager](https://warmada.com/job/mintel-client-success-manager-latin-america-85cacded-841c-44cf-9500-71fd2cf18811?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
@@ -157,7 +157,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | LearnUpon | Customer Success Manager, Enterprise | Philadelphia | Dec 14 | [Apply](https://job-boards.greenhouse.io/learnupon/jobs/8985686002) · [Find the hiring manager](https://warmada.com/job/learnupon-customer-success-manager-enterprise-8cf1a8ed-e19b-4167-8f5e-1f149fe89a41?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 
-## Remote (61)
+## Remote (60)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -221,7 +221,6 @@ A bad listing? Email hello@warmada.com with the link.
 | HiveMQ GmbH | Senior Support Engineer - North America | United States | Dec 14 | [Apply](https://jobs.ashbyhq.com/hivemq/99850e64-e22b-450d-b314-0f7ef52ec4b3) · [Find the hiring manager](https://warmada.com/job/hivemq-gmbh-senior-support-engineer-north-america-11b60669-35dc-4d81-baa4-5b7392dba477?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | [GitLab](https://warmada.com/companies/gitlab?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Senior Manager of Public Sector, Professional Services | Remote, United States | Dec 14 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8980155002) · [Find the hiring manager](https://warmada.com/job/gitlab-senior-manager-of-public-sector-professional-services-0a008883-20e4-44c9-bcc6-5623f9f0f16a?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 | Omada Health | Customer Success Manager - Mid Market | Remote, USA | Dec 14 | [Apply](https://job-boards.greenhouse.io/omadahealth/jobs/8435153) · [Find the hiring manager](https://warmada.com/job/omada-health-customer-success-manager-mid-market-300b885e-b9f4-4e39-adf4-947446ac13ff?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
-| [Reacher](https://warmada.com/companies/reacher?utm_source=github&utm_medium=list&utm_campaign=customer-success) | Head of Customer Support | Remote, United States | Dec 13 | [Apply](https://jobs.ashbyhq.com/reacher/948c0526-1b30-469f-bb27-8a757bcd5c54) · [Find the hiring manager](https://warmada.com/job/reacher-head-of-customer-support-503cfabe-94fa-4fbc-a1c5-d1cfee2ab96b?utm_source=github&utm_medium=list&utm_campaign=customer-success) |
 
 ## Elsewhere in the US (59)
 
